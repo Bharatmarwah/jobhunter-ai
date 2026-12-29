@@ -1,0 +1,7 @@
+node_modules/
+dist/
+
+# Local secrets & environment files (use .env.example as the template)
+.env
+.env.*
+!.env.example

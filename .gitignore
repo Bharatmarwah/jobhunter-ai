@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+uploads/
+
+# Local secrets & environment files (never commit — use .env.example as the template)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Local-only / personal files
+MASTER_PROMPT.txt
+backup_for_friend.sql
+*.sql.gz
+*.pem
+*.key
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+*.local
+
